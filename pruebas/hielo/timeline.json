@@ -1,0 +1,811 @@
+{
+ "titulo": "BAJO EL HIELO",
+ "episodio": 0,
+ "voz": "elevenlabs:wnKyx1zkUEUnfURKiuaP",
+ "arranque": 0.35,
+ "vel": 1.0,
+ "ajustes": {
+  "stability": 0.45,
+  "similarity_boost": 0.85,
+  "style": 0.3,
+  "use_speaker_boost": true
+ },
+ "lineas": [
+  {
+   "id": "h01",
+   "texto": "El hielo se rompe... y caes al agua.",
+   "pausa": 0.45,
+   "palabras": [
+    [
+     "El",
+     0.0,
+     0.163
+    ],
+    [
+     "hielo",
+     0.209,
+     0.418
+    ],
+    [
+     "se",
+     0.476,
+     0.546
+    ],
+    [
+     "rompe...",
+     0.604,
+     1.161
+    ],
+    [
+     "y",
+     1.37,
+     1.463
+    ],
+    [
+     "caes",
+     1.544,
+     1.765
+    ],
+    [
+     "al",
+     1.823,
+     1.881
+    ],
+    [
+     "agua.",
+     1.95,
+     2.276
+    ]
+   ],
+   "inicio": 0.35,
+   "duracion": 2.276,
+   "audio": "hielo/h01.wav"
+  },
+  {
+   "id": "l02",
+   "texto": "Está a cero grados. Se te corta la respiración... y el corazón se dispara.",
+   "pausa": 0.35,
+   "palabras": [
+    [
+     "Está",
+     0.0,
+     0.36
+    ],
+    [
+     "a",
+     0.441,
+     0.476
+    ],
+    [
+     "cero",
+     0.511,
+     0.731
+    ],
+    [
+     "grados.",
+     0.755,
+     1.265
+    ],
+    [
+     "Se",
+     1.335,
+     1.451
+    ],
+    [
+     "te",
+     1.498,
+     1.567
+    ],
+    [
+     "corta",
+     1.625,
+     1.892
+    ],
+    [
+     "la",
+     1.927,
+     1.985
+    ],
+    [
+     "respiración...",
+     2.043,
+     2.902
+    ],
+    [
+     "y",
+     3.146,
+     3.228
+    ],
+    [
+     "el",
+     3.297,
+     3.379
+    ],
+    [
+     "corazón",
+     3.46,
+     3.889
+    ],
+    [
+     "se",
+     3.947,
+     4.017
+    ],
+    [
+     "dispara.",
+     4.063,
+     4.737
+    ]
+   ],
+   "inicio": 3.076,
+   "duracion": 4.737,
+   "audio": "hielo/l02.wav"
+  },
+  {
+   "id": "c01",
+   "texto": "¿Qué haces? A: intentas salir con todas tus fuerzas. B: te agarras al borde, y esperas un minuto. Escribe tu letra.",
+   "pausa": 2.2,
+   "palabras": [
+    [
+     "¿Qué",
+     0.0,
+     0.279
+    ],
+    [
+     "haces?",
+     0.302,
+     0.859
+    ],
+    [
+     "A:",
+     1.463,
+     1.649
+    ],
+    [
+     "intentas",
+     1.707,
+     2.171
+    ],
+    [
+     "salir",
+     2.194,
+     2.438
+    ],
+    [
+     "con",
+     2.485,
+     2.624
+    ],
+    [
+     "todas",
+     2.705,
+     2.972
+    ],
+    [
+     "tus",
+     3.019,
+     3.158
+    ],
+    [
+     "fuerzas.",
+     3.204,
+     3.831
+    ],
+    [
+     "B:",
+     4.272,
+     4.714
+    ],
+    [
+     "te",
+     5.039,
+     5.132
+    ],
+    [
+     "agarras",
+     5.166,
+     5.503
+    ],
+    [
+     "al",
+     5.573,
+     5.631
+    ],
+    [
+     "borde,",
+     5.677,
+     6.095
+    ],
+    [
+     "y",
+     6.223,
+     6.304
+    ],
+    [
+     "esperas",
+     6.362,
+     6.676
+    ],
+    [
+     "un",
+     6.757,
+     6.803
+    ],
+    [
+     "minuto.",
+     6.827,
+     7.396
+    ],
+    [
+     "Escribe",
+     7.721,
+     8.173
+    ],
+    [
+     "tu",
+     8.22,
+     8.29
+    ],
+    [
+     "letra.",
+     8.324,
+     9.242
+    ]
+   ],
+   "inicio": 8.162,
+   "duracion": 9.242,
+   "audio": "hielo/c01.wav"
+  },
+  {
+   "id": "a1",
+   "texto": "Si luchas ahora, jadeas sin control. Un solo trago de agua helada... y te hundes.",
+   "pausa": 0.6,
+   "palabras": [
+    [
+     "Si",
+     0.0,
+     0.174
+    ],
+    [
+     "luchas",
+     0.221,
+     0.488
+    ],
+    [
+     "ahora,",
+     0.557,
+     1.022
+    ],
+    [
+     "jadeas",
+     1.196,
+     1.637
+    ],
+    [
+     "sin",
+     1.66,
+     1.811
+    ],
+    [
+     "control.",
+     1.858,
+     2.403
+    ],
+    [
+     "Un",
+     2.682,
+     2.844
+    ],
+    [
+     "solo",
+     2.914,
+     3.088
+    ],
+    [
+     "trago",
+     3.123,
+     3.367
+    ],
+    [
+     "de",
+     3.413,
+     3.471
+    ],
+    [
+     "agua",
+     3.529,
+     3.727
+    ],
+    [
+     "helada...",
+     3.75,
+     4.377
+    ],
+    [
+     "y",
+     4.656,
+     4.748
+    ],
+    [
+     "te",
+     4.83,
+     4.911
+    ],
+    [
+     "hundes.",
+     4.969,
+     5.851
+    ]
+   ],
+   "inicio": 19.604,
+   "duracion": 5.851,
+   "audio": "hielo/a1.wav"
+  },
+  {
+   "id": "b1",
+   "texto": "El truco es esperar. En un minuto, el golpe de frío pasa... y vuelves a respirar.",
+   "pausa": 0.35,
+   "palabras": [
+    [
+     "El",
+     0.0,
+     0.151
+    ],
+    [
+     "truco",
+     0.221,
+     0.546
+    ],
+    [
+     "es",
+     0.569,
+     0.627
+    ],
+    [
+     "esperar.",
+     0.685,
+     1.254
+    ],
+    [
+     "En",
+     1.637,
+     1.765
+    ],
+    [
+     "un",
+     1.846,
+     1.892
+    ],
+    [
+     "minuto,",
+     1.916,
+     2.496
+    ],
+    [
+     "el",
+     2.612,
+     2.775
+    ],
+    [
+     "golpe",
+     2.833,
+     3.111
+    ],
+    [
+     "de",
+     3.146,
+     3.204
+    ],
+    [
+     "frío",
+     3.262,
+     3.506
+    ],
+    [
+     "pasa...",
+     3.564,
+     4.087
+    ],
+    [
+     "y",
+     4.47,
+     4.54
+    ],
+    [
+     "vuelves",
+     4.609,
+     4.957
+    ],
+    [
+     "a",
+     5.016,
+     5.039
+    ],
+    [
+     "respirar.",
+     5.097,
+     6.084
+    ]
+   ],
+   "inicio": 26.055,
+   "duracion": 6.084,
+   "audio": "hielo/b1.wav"
+  },
+  {
+   "id": "b2",
+   "texto": "Ahora tienes unos diez minutos, antes de que tus brazos dejen de responder.",
+   "pausa": 0.35,
+   "palabras": [
+    [
+     "Ahora",
+     0.0,
+     0.279
+    ],
+    [
+     "tienes",
+     0.325,
+     0.546
+    ],
+    [
+     "unos",
+     0.604,
+     0.766
+    ],
+    [
+     "diez",
+     0.801,
+     0.929
+    ],
+    [
+     "minutos,",
+     0.975,
+     1.544
+    ],
+    [
+     "antes",
+     1.637,
+     1.939
+    ],
+    [
+     "de",
+     1.974,
+     2.02
+    ],
+    [
+     "que",
+     2.067,
+     2.136
+    ],
+    [
+     "tus",
+     2.171,
+     2.299
+    ],
+    [
+     "brazos",
+     2.334,
+     2.647
+    ],
+    [
+     "dejen",
+     2.694,
+     2.937
+    ],
+    [
+     "de",
+     2.984,
+     3.042
+    ],
+    [
+     "responder.",
+     3.1,
+     4.18
+    ]
+   ],
+   "inicio": 32.489,
+   "duracion": 4.18,
+   "audio": "hielo/b2.wav"
+  },
+  {
+   "id": "b3",
+   "texto": "Gírate hacia donde viniste. Patalea hasta quedar en horizontal... y deslízate fuera.",
+   "pausa": 0.35,
+   "palabras": [
+    [
+     "Gírate",
+     0.0,
+     0.43
+    ],
+    [
+     "hacia",
+     0.476,
+     0.662
+    ],
+    [
+     "donde",
+     0.697,
+     0.894
+    ],
+    [
+     "viniste.",
+     0.929,
+     1.486
+    ],
+    [
+     "Patalea",
+     1.66,
+     2.183
+    ],
+    [
+     "hasta",
+     2.206,
+     2.403
+    ],
+    [
+     "quedar",
+     2.45,
+     2.67
+    ],
+    [
+     "en",
+     2.717,
+     2.763
+    ],
+    [
+     "horizontal...",
+     2.798,
+     3.541
+    ],
+    [
+     "y",
+     3.785,
+     3.866
+    ],
+    [
+     "deslízate",
+     3.947,
+     4.412
+    ],
+    [
+     "fuera.",
+     4.458,
+     5.108
+    ]
+   ],
+   "inicio": 37.019,
+   "duracion": 5.108,
+   "audio": "hielo/b3.wav"
+  },
+  {
+   "id": "b4",
+   "texto": "Y no te levantes. Rueda, hasta llegar a hielo firme.",
+   "pausa": 0.45,
+   "palabras": [
+    [
+     "Y",
+     0.0,
+     0.104
+    ],
+    [
+     "no",
+     0.174,
+     0.267
+    ],
+    [
+     "te",
+     0.325,
+     0.383
+    ],
+    [
+     "levantes.",
+     0.418,
+     1.057
+    ],
+    [
+     "Rueda,",
+     1.335,
+     1.858
+    ],
+    [
+     "hasta",
+     2.009,
+     2.229
+    ],
+    [
+     "llegar",
+     2.252,
+     2.485
+    ],
+    [
+     "a",
+     2.519,
+     2.543
+    ],
+    [
+     "hielo",
+     2.577,
+     2.775
+    ],
+    [
+     "firme.",
+     2.821,
+     3.576
+    ]
+   ],
+   "inicio": 42.477,
+   "duracion": 3.576,
+   "audio": "hielo/b4.wav"
+  },
+  {
+   "id": "d1",
+   "texto": "Es la regla uno, diez, uno. Un minuto para respirar. Diez para salir. Y una hora, antes de perder el conocimiento.",
+   "pausa": 0.4,
+   "palabras": [
+    [
+     "Es",
+     0.0,
+     0.151
+    ],
+    [
+     "la",
+     0.197,
+     0.267
+    ],
+    [
+     "regla",
+     0.325,
+     0.569
+    ],
+    [
+     "uno,",
+     0.65,
+     1.057
+    ],
+    [
+     "diez,",
+     1.126,
+     1.695
+    ],
+    [
+     "uno.",
+     1.846,
+     2.403
+    ],
+    [
+     "Un",
+     2.647,
+     2.81
+    ],
+    [
+     "minuto",
+     2.856,
+     3.204
+    ],
+    [
+     "para",
+     3.262,
+     3.425
+    ],
+    [
+     "respirar.",
+     3.471,
+     4.145
+    ],
+    [
+     "Diez",
+     4.586,
+     4.957
+    ],
+    [
+     "para",
+     5.027,
+     5.213
+    ],
+    [
+     "salir.",
+     5.259,
+     5.805
+    ],
+    [
+     "Y",
+     6.316,
+     6.432
+    ],
+    [
+     "una",
+     6.548,
+     6.699
+    ],
+    [
+     "hora,",
+     6.734,
+     7.187
+    ],
+    [
+     "antes",
+     7.279,
+     7.686
+    ],
+    [
+     "de",
+     7.721,
+     7.779
+    ],
+    [
+     "perder",
+     7.825,
+     8.115
+    ],
+    [
+     "el",
+     8.15,
+     8.197
+    ],
+    [
+     "conocimiento.",
+     8.255,
+     9.427
+    ]
+   ],
+   "inicio": 46.503,
+   "duracion": 9.427,
+   "audio": "hielo/d1.wav"
+  },
+  {
+   "id": "c08",
+   "texto": "Un minuto quieto, en agua helada. ¿Tú habrías aguantado?",
+   "pausa": 1.0,
+   "palabras": [
+    [
+     "Un",
+     0.0,
+     0.163
+    ],
+    [
+     "minuto",
+     0.209,
+     0.499
+    ],
+    [
+     "quieto,",
+     0.557,
+     1.08
+    ],
+    [
+     "en",
+     1.149,
+     1.254
+    ],
+    [
+     "agua",
+     1.335,
+     1.498
+    ],
+    [
+     "helada.",
+     1.521,
+     2.055
+    ],
+    [
+     "¿Tú",
+     2.171,
+     2.345
+    ],
+    [
+     "habrías",
+     2.38,
+     2.647
+    ],
+    [
+     "aguantado?",
+     2.717,
+     3.576
+    ]
+   ],
+   "inicio": 56.33,
+   "duracion": 3.576,
+   "audio": "hielo/c08.wav"
+  }
+ ],
+ "total": 60.91
+}
