@@ -560,10 +560,14 @@ class RegistryTweak(Tweak):
         return self.values(ctx)
 
     def state(self, ctx: Context) -> str:
-        applied = [v.is_applied() for v in self.values(ctx)]
-        if not applied:
+        values = self.values(ctx)
+        if not values:
             return UNKNOWN
-        return ON if all(applied) else PARTIAL if any(applied) else OFF
+        applied = [v for v in values if v.is_applied()]
+        if len(applied) == len(values):
+            return ON
+        # Los valores que ya coinciden de fábrica no cuentan como «parcialmente aplicado».
+        return PARTIAL if any(callable(v.target) or v.target != v.default for v in applied) else OFF
 
     def _write_all(self, ctx: Context, plan: List[Tuple[RegValue, Any, Optional[int]]]) -> None:
         """Escribe y verifica. Si algo falla, deja todo como estaba antes de empezar."""
@@ -1373,8 +1377,7 @@ def build_ui_classes() -> Any:
         def __init__(self) -> None:
             super().__init__(fg_color=C["bg"])
             self.title(f"{APP_NAME} {APP_VERSION}")
-            self.geometry("1140x800")
-            self.minsize(940, 640)
+            self._fit_to_screen()
             self.events: "queue.Queue[Tuple[Any, ...]]" = queue.Queue()
             self.backup = BackupStore(BACKUP_FILE)
             self.busy = False
@@ -1398,6 +1401,18 @@ def build_ui_classes() -> Any:
             self.after(50, self._poll)
             self.after(30_000, self._collect_garbage)
             self.after(200, self._startup)
+
+        def _fit_to_screen(self) -> None:
+            """Cabe entera (con la barra de tareas) también en 1366x768 o con escalado."""
+            scale = self._get_window_scaling()
+            screen_w, screen_h = self.winfo_screenwidth(), self.winfo_screenheight()
+            width = min(1140, int(screen_w / scale) - 20)
+            height = min(800, int((screen_h - 90 * scale) / scale))
+            self.compact = height < 720
+            x = max(0, int((screen_w - width * scale) / 2))
+            y = max(0, int((screen_h - 90 * scale - height * scale) / 2))
+            self.geometry(f"{width}x{height}+{x}+{y}")
+            self.minsize(min(900, width), min(560, height))
 
         # ---- Construcción ----------------------------------------------------
 
@@ -1445,7 +1460,7 @@ def build_ui_classes() -> Any:
             self.apply_button.grid(row=0, column=1, rowspan=2)
 
             self.console = ctk.CTkTextbox(
-                main, height=136, fg_color=C["console"], corner_radius=10, border_width=1,
+                main, height=84 if self.compact else 136, fg_color=C["console"], corner_radius=10, border_width=1,
                 border_color=C["line"], text_color=C["muted"], wrap="word",
                 font=ctk.CTkFont(family="Consolas", size=12))
             self.console.grid(row=2, column=0, sticky="ew")
@@ -1724,6 +1739,8 @@ def build_ui_classes() -> Any:
             if not self.restore_point_done:
                 lines = ["Se va a aplicar:"] * bool(to_enable) + [f"  •  {t.title}" for t in to_enable]
                 lines += ["Se va a revertir:"] * bool(to_revert) + [f"  •  {t.title}" for t in to_revert]
+                if len(lines) > 7:
+                    lines = lines[:6] + [f"  …y {len(to_enable) + len(to_revert) - 5} más"]
                 answer = self.ask(
                     "¿Crear antes un punto de restauración?",
                     "\n".join(lines) + "\n\nLa app ya guarda los valores originales. El punto de "
